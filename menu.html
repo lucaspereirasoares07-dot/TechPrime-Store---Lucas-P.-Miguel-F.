@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>TechPrime Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+        color: #111;
+        overflow-x: hidden; 
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 40px;
+        border-bottom: 1px solid #e5e5e5;
+        position: sticky;
+        top: 0;
+        background: #fff;
+        z-index: 10;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: -1px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 32px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        text-decoration: none;
+        color: #111;
+        font-size: 18px;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+    .menu a:hover {
+        color: #0077ff;
+    }
+
+    .banner {
+        width: 100%;
+        min-height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 60px;
+        gap: 40px;
+        flex-wrap: wrap;
+        color: #111;
+        box-sizing: border-box;
+    }
+
+    .banner-text {
+        flex: 1 1 400px;
+        max-width: 500px;
+    }
+
+    .banner-text h1 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .banner-text p {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .banner-image {
+        flex: 0 0 400px;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .banner-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .produtos {
+        padding: 40px 5%;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        box-sizing: border-box;
+    }
+
+    .produto {
+        border: 1px solid #e5e5e5;
+        border-radius: 14px;
+        padding: 15px;
+        transition: 0.3s;
+        cursor: pointer;
+        text-align: center;
+        background: #fff;
+    }
+
+    .produto:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .produto img {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+        background: #f5f5f5;
+        border-radius: 10px;
+    }
+
+    .produto h3 {
+        margin: 10px 0 5px;
+        font-size: 20px;
+    }
+
+    .produto p {
+        color: #555;
+        font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+        .banner {
+            flex-direction: column-reverse;
+            align-items: center;
+            padding: 20px;
+        }
+        .banner-text {
+            text-align: center;
+        }
+        .banner-image {
+            max-width: 300px;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TechPrime Store</div>
+
+    <nav class="menu">
+        <a href="menu.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="tabela.html">Tabela</a>
+        <a href="formulario.html">Login</a>
+        <a href="links.html">Afiliados</a>
+    </nav>
+</header>
+
+
+<div class="banner">
+    <div class="banner-text">
+        <h1>O futuro está aqui</h1>
+        <p>Conheça os melhores produtos tecnológicos da TechPrime Store: inovação, luxo e desempenho.</p>
+    </div>
+    <div class="banner-image">
+        <img src="https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro-max.png" alt="iPhones">
+    </div>
+</div>
+
+<section class="produtos">
+    <div class="produto">
+        <img src="https://martinelloeletrodomesticos.fbitsstatic.net/img/p/smartphone-apple-iphone-16-128gb-preto-5g-tela-6-1-12mp-selfie-12mp-ios-16-80074/266666.jpg?w=482&h=482&v=no-change&qs=ignore" alt="iPhone 16">
+        <h3>iPhone 16</h3>
+        <p>O mais avançado até agora.</p>
+    </div>
+
+    <div class="produto">
+        <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-family-hero" alt="iPhone 15 Pro">
+        <h3>iPhone 15 Pro</h3>
+        <p>Design em titânio, ultraperformático.</p>
+    </div>
+
+    <div class="produto">
+        <img src="https://www.iplacecorp.com.br/ccstore/v1/images/?source=/file/v664871407572336846/products/226612.00.638481763116316050-apple-iphone-14-plus-128gb-meia-noite-mq4x3br-a.jpg&height=475&width=475" alt="iPhone 14">
+        <h3>iPhone 14</h3>
+        <p>Tecnologia de ponta com ótimo custo-benefício.</p>
+    </div>
+</section>
+
+</body>
+</html>

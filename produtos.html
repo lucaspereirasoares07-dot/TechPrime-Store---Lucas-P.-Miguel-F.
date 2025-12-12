@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>TechPrime Store - Catálogo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background: #f5f5f5;
+        color: #111;
+        overflow-x: hidden;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 40px;
+        border-bottom: 1px solid #e5e5e5;
+        position: sticky;
+        top: 0;
+        background: #fff;
+        z-index: 10;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: -1px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 32px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        text-decoration: none;
+        color: #111;
+        font-size: 18px;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+    .menu a:hover {
+        color: #0077ff;
+    }
+
+    h2 {
+        text-align: center;
+        margin: 40px 0 20px;
+        font-size: 32px;
+        font-weight: 700;
+        color: #333;
+    }
+
+    .produtos {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto 60px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+    }
+
+    .produto {
+        background: #fff;
+        border: 2px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 15px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .produto:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .produto img {
+        width: 100%;
+        height: 180px;
+        object-fit: contain;
+        background: #f0f0f0;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    .produto h3 {
+        margin: 10px 0 5px;
+        font-size: 20px;
+        color: #111;
+    }
+
+    .produto p {
+        color: #555;
+        font-size: 14px;
+        margin-bottom: 0;
+    }
+
+    .categoria {
+        margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+        .produto img {
+            height: 150px;
+        }
+        h2 {
+            font-size: 26px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechPrime Store</div>
+    <nav class="menu">
+        <a href="menu.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="tabela.html">Tabela</a>
+        <a href="formulario.html">Login</a>
+        <a href="links.html">Afiliados</a>
+    </nav>
+</header>
+
+<div class="categoria">
+    <h2>iPhones</h2>
+    <section class="produtos">
+        <div class="produto">
+            <img src="https://martinelloeletrodomesticos.fbitsstatic.net/img/p/smartphone-apple-iphone-16-128gb-preto-5g-tela-6-1-12mp-selfie-12mp-ios-16-80074/266666.jpg?w=482&h=482&v=no-change&qs=ignore" alt="iPhone 16">
+            <h3>iPhone 16</h3>
+            <p>O mais avançado até agora.</p>
+        </div>
+        <div class="produto">
+            <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-family-hero" alt="iPhone 15 Pro">
+            <h3>iPhone 15 Pro</h3>
+            <p>Design em titânio, ultraperformático.</p>
+        </div>
+        <div class="produto">
+            <img src="https://www.iplacecorp.com.br/ccstore/v1/images/?source=/file/v664871407572336846/products/226612.00.638481763116316050-apple-iphone-14-plus-128gb-meia-noite-mq4x3br-a.jpg&height=475&width=475" alt="iPhone 14">
+            <h3>iPhone 14</h3>
+            <p>Tecnologia de ponta com ótimo custo-benefício.</p>
+        </div>
+        <div class="produto">
+            <img src="https://trocafone.vtexassets.com/arquivos/ids/338538-800-auto?v=638890665641670000&width=800&height=auto&aspect=true" alt="iPhone 13">
+            <h3>iPhone 13</h3>
+            <p>Ótimo desempenho com valor acessível.</p>
+        </div>
+        <div class="produto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDqvjGB9_0O6OWEN3wQySuwl_YDWaUrBqRCw&s" alt="iPhone 12">
+            <h3>iPhone 12</h3>
+            <p>Design elegante e câmera poderosa.</p>
+        </div>
+        <div class="produto">
+            <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone11-select-2019-family" alt="iPhone 11">
+            <h3>iPhone 11</h3>
+            <p>Popular e confiável, excelente custo-benefício.</p>
+        </div>
+    </section>
+</div>
+
+<div class="categoria">
+    <h2>MacBooks</h2>
+    <section class="produtos">
+        <div class="produto">
+            <img src="https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mbp14-silver2.png" alt="MacBook Pro 14">
+            <h3>MacBook Pro 14"</h3>
+            <p>Potência profissional e performance incrível.</p>
+        </div>
+        <div class="produto">
+            <img src="https://dcdn-us.mitiendanube.com/stores/003/772/365/products/1b77455b0aa7e6cf1d0dd59402e2d5b8awsaccesskeyidakiatclmsgfx4j7tu445expires1728484145signaturepad03wqigjyx2bsmg5uonsuh8qvg3d-d1818f6eeaba56c26c16969481653977-1024-1024-03afe72a9bbe2e934e17501854892264-1024-1024.webp" alt="MacBook Air M2">
+            <h3>MacBook Air M2</h3>
+            <p>Leve, fino e extremamente eficiente.</p>
+        </div>
+        <div class="produto">
+            <img src="https://m.media-amazon.com/images/I/4122+FXSTVL._AC_UF1000,1000_QL80_.jpg" alt="MacBook Pro 16">
+            <h3>MacBook Pro 16"</h3>
+            <p>O máximo de performance para profissionais.</p>
+        </div>
+        <div class="produto">
+            <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=892&hei=820&fmt=jpeg&qlt=90&.v=M2RyY09CWXlTQUp1KzEveHR6VXNxcTQ1bzN1SitYTU83Mm9wbk1xa1lWN2h4SGtCQ2R3aStVaDRhL2VUV1NjdkJkRlpCNVhYU3AwTldRQldlSnpRa0lIV0Fmdk9rUlVsZ3hnNXZ3K3lEVlk" alt="MacBook Air 13">
+            <h3>MacBook Air 13"</h3>
+            <p>Compacto, eficiente e moderno.</p>
+        </div>
+        <div class="produto">
+            <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111999_SP747_mbp13-gray.jpg" alt="MacBook Pro 13">
+            <h3>MacBook Pro 13"</h3>
+            <p>Performance sólida e confiável.</p>
+        </div>
+        <div class="produto">
+            <img src="https://www.mastertronic.com.br/media/catalog/product/cache/1/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/a/p/apple_mgnd3ll_a_13_3_macbook_air_with_1605033014_1604829.jpg" alt="MacBook Air Gold">
+            <h3>MacBook Air Gold</h3>
+            <p>Elegante, leve e potente para o dia a dia.</p>
+        </div>
+    </section>
+</div>
+
+<div class="categoria">
+    <h2>Consoles</h2>
+    <section class="produtos">
+        <div class="produto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQORskpVCp5do6RIg54TenOmIJb-NJa8Ki20w&s" alt="PlayStation 5">
+            <h3>PlayStation 5</h3>
+            <p>Console de última geração Sony.</p>
+        </div>
+        <div class="produto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYFRrbQ9WDJ6hiIreMaoOfVVLfR6gzKlr5bw&s" alt="Xbox Series X">
+            <h3>Xbox Series X</h3>
+            <p>Poder e performance com gráficos incríveis.</p>
+        </div>
+        <div class="produto">
+            <img src="https://images.tcdn.com.br/img/img_prod/872390/console_nintendo_switch_oled_64gb_edicao_mario_kart_8_deluxe_branco_1563_2_eb51aa2716573233f2e69a75f57cf472.jpg" alt="Nintendo Switch OLED">
+            <h3>Nintendo Switch OLED</h3>
+            <p>Portátil e versátil, ideal para qualquer lugar.</p>
+        </div>
+        <div class="produto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrgGsCn8xRUDZ99oDb_1O_CxmSrAUp-4neWQ&s" alt="Nintendo Switch">
+            <h3>Nintendo Switch</h3>
+            <p>Console portátil com biblioteca enorme de jogos.</p>
+        </div>
+    </section>
+</div>
+
+<div class="categoria">
+    <h2>AirPods</h2>
+    <section class="produtos">
+        <div class="produto">
+            <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MWP22?wid=904&hei=840&fmt=jpeg&qlt=90&.v=1632861346000" alt="AirPods 2">
+            <h3>AirPods 2</h3>
+            <p>Qualidade de áudio excelente e fácil de usar.</p>
+        </div>
+        <div class="produto">
+            <img src="https://cdn.sistemawbuy.com.br/arquivos/ef84feb92fef0a3752f7ad6e75390237/produtos/642368d99813d/960x0-642368d9d10e2.jpg" alt="AirPods Pro">
+            <h3>AirPods Pro</h3>
+            <p>Cancelamento de ruído e som imersivo.</p>
+        </div>
+        <div class="produto">
+            <img src="https://cdn.awsli.com.br/600x1000/2557/2557636/produto/257216364/airpods-max-select-spacegray-202011-xhlyvosroq.jpg" alt="AirPods Max">
+            <h3>AirPods Max</h3>
+            <p>Áudio premium e design sofisticado.</p>
+        </div>
+        <div class="produto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrwJXx2O5URsDkpAvkqUGLSHPZp6xBIKCtbQ&s" alt="AirPods Pro 2">
+            <h3>AirPods Pro 2</h3>
+            <p>Nova geração com som aprimorado e cancelamento de ruído.</p>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>TechPrime Store - Afiliados</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Inter", sans-serif;
+        background: #f5f5f5;
+        color: #111;
+        overflow-x: hidden;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 40px;
+        border-bottom: 1px solid #e5e5e5;
+        background: #fff;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: -1px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 32px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        text-decoration: none;
+        color: #111;
+        font-size: 18px;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+    .menu a:hover {
+        color: #0077ff;
+    }
+
+    main {
+        padding: 40px 5%;
+    }
+
+    main h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+        text-align: center;
+        color: #333;
+    }
+
+    .afiliados {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+
+    .afiliado {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: 0.3s;
+    }
+
+    .afiliado:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .afiliado img {
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+        border-radius: 12px;
+        background: #f5f5f5;
+        margin-bottom: 15px;
+    }
+
+    .afiliado h3 {
+        margin: 10px 0;
+        font-size: 20px;
+    }
+
+    .afiliado p {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 15px;
+    }
+
+    .afiliado a {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #0077ff;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.2s;
+    }
+
+    .afiliado a:hover {
+        background: #005fcc;
+    }
+
+    @media (max-width: 900px) {
+        main {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TechPrime Store</div>
+    <nav class="menu">
+        <a href="menu.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="tabela.html">Tabela</a>
+        <a href="formulario.html">Contato</a>
+        <a href="links.html">Links</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Programa de Afiliados</h1>
+
+    <div class="afiliados">
+       
+        <div class="afiliado">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+            <h3>Apple</h3>
+            <p>Produtos Apple com links de afiliado.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Nintendo.svg" alt="Nintendo">
+            <h3>Nintendo</h3>
+            <p>Consoles e jogos Nintendo.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+            <h3>Microsoft</h3>
+            <p>Produtos Microsoft e Xbox.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://t.ctcdn.com.br/xdXsVplnN_RYlwRxGTtroJHmxck=/1080x1080/smart/i489966.jpeg" alt="Sony">
+            <h3>Sony</h3>
+            <p>Consoles PlayStation e produtos Sony.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI-wcYHzxi40i1q_lYlmgNsFOCgoQrvqJkcA&s" alt="Kabum">
+            <h3>Kabum</h3>
+            <p>Eletrônicos e hardware em promoção.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_772166-MLA91418682359_092025-O.webp" alt="Pichau">
+            <h3>Pichau</h3>
+            <p>Hardware e PCs gamer.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5DlsZ1nIQ1zHI0w3e1rmNK1L7EYlCKfV4Gg&s" alt="Trocafone">
+            <h3>Trocafone</h3>
+            <p>Smartphones e eletrônicos recondicionados.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://t2.tudocdn.net/393508?w=1920" alt="MSI">
+            <h3>MSI</h3>
+            <p>Notebooks e placas de vídeo para gamers.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+        <div class="afiliado">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Nvidia_logo.svg" alt="Nvidia">
+            <h3>Nvidia</h3>
+            <p>Placas de vídeo e soluções gráficas.</p>
+            <a href="#">Visitar</a>
+        </div>
+
+    </div>
+</main>
+
+</body>
+</html>
